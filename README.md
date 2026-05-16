@@ -29,7 +29,7 @@ A simple yet intelligent conversational chatbot built with Python, NLTK, and sci
 1. Clone or download this repository:
 ```bash
 git clone <repository-url>
-cd Chat_Bot
+cd Simple_Chat_Bot
 ```
 
 2. Create a virtual environment (optional but recommended):
