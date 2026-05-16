@@ -128,6 +128,8 @@ if similarities[0, best_match_index] > 0.1:  # Increase for stricter matching
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
+Copyright (c) 2026 Eswaran Tirupathi
+
 ## Contributing
 
 Contributions are welcome! Feel free to:
