@@ -142,10 +142,6 @@ Contributions are welcome! Feel free to:
 
 This is an educational project created for learning purposes. It provides basic conversational abilities and is not intended to replace professional chatbot systems.
 
-## Author
-
-Created as part of the IIP 2026 – AIoT & Cybersecurity Development program
-
 ## Support
 
 For issues, questions, or suggestions, please open an issue on the repository.
